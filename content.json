@@ -1,0 +1,78 @@
+{
+  "business_name": "Plumber Orange County",
+  "phone": "(714) 783-9433",
+  "email": "service@plumberorangecounty.com",
+  "address": null,
+  "hours": {
+    "monday_friday": "12 AM – 12 PM",
+    "saturday": "12 AM – 12 PM",
+    "sunday": "Emergency calls only",
+    "note": "Hours as shown on original site — likely a formatting error (possibly meant 12 AM – 12 AM / 24 hrs)"
+  },
+  "years_in_business": "More than a decade",
+  "license_status": "Licensed and insured",
+  "emergency_service": "24/7 emergency service",
+  "services": [
+    "Emergency Plumbing",
+    "Drain Cleaning & Clog Removal",
+    "Water Heater Repair & Installation",
+    "Sewer Line Repair and Service",
+    "Leak Detection & Slab Leak Repair",
+    "Fixture Installation & Repair",
+    "Water Filtration & Softening Systems",
+    "Commercial Plumbing Services"
+  ],
+  "service_areas": [
+    "Anaheim",
+    "Irvine",
+    "Santa Ana",
+    "Huntington Beach",
+    "Newport Beach",
+    "Costa Mesa",
+    "Garden Grove",
+    "Fullerton",
+    "Tustin",
+    "Orange",
+    "Lake Forest",
+    "Mission Viejo",
+    "Yorba Linda",
+    "Fountain Valley"
+  ],
+  "testimonials": [
+    {
+      "name": "Sarah J.",
+      "location": "Fullerton, CA",
+      "quote": "Professional, polite, and fairly priced"
+    },
+    {
+      "name": "David M.",
+      "location": "Anaheim, CA",
+      "quote": "Lifesavers — late-night emergency drain service"
+    },
+    {
+      "name": "Maria L.",
+      "location": "Costa Mesa, CA",
+      "quote": "Smooth from start to finish — tankless water heater installation"
+    }
+  ],
+  "team_members": [],
+  "social_links": {},
+  "brand_colors": {
+    "primary": "#1a56a4",
+    "secondary": "#0d2d5e",
+    "accent": "#f97316"
+  },
+  "images_downloaded": [
+    "assets/images/plumber-orange-county-site-logo-1.png",
+    "assets/images/emergency-plumber-orange-county-ca.jpg",
+    "assets/images/drain-cleaning-and-clog-removal-orange-county-ca.jpg",
+    "assets/images/water-heater-repair-and-installation-orange-county-ca.jpg",
+    "assets/images/sewer-line-services-orange-county-ca.jpg",
+    "assets/images/leak-detection-and-slab-leak-repair-orange-county-ca.jpg",
+    "assets/images/fixture-repair-and-installation-orange-county-ca.jpg",
+    "assets/images/water-filter-installation-and-repair-orange-county-california.jpg",
+    "assets/images/commercial-plumbing-services-orange-county-ca.jpg"
+  ],
+  "original_url": "https://plumberorangecounty.co/",
+  "scraping_notes": "No physical address on original site. Hours on original site show '12 AM – 12 PM' which appears to be a formatting error (possibly 24/7 or 12AM-12PM interpreted differently). Reproduced as-is from source. No logo for no-address issue."
+}
